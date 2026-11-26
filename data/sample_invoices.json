@@ -1,0 +1,104 @@
+[
+  {
+    "invoice_id": "INV-2026-001",
+    "vendor": "Acme Cloud Services",
+    "po_number": "PO-1001",
+    "total_amount": 12000.0,
+    "currency": "USD",
+    "line_items": [
+      { "description": "Enterprise Cloud Hosting - Q1", "qty": 1, "unit_price": 12000.0 }
+    ]
+  },
+  {
+    "invoice_id": "INV-2026-002",
+    "vendor": "Apex Logistics",
+    "po_number": "PO-1002",
+    "total_amount": 4850.0,
+    "currency": "USD",
+    "line_items": [
+      { "description": "Freight Shipping", "qty": 10, "unit_price": 450.0 },
+      { "description": "Fuel Surcharge", "qty": 1, "unit_price": 350.0 }
+    ]
+  },
+  {
+    "invoice_id": "INV-2026-003",
+    "vendor": "Northstar Office Supplies",
+    "po_number": "PO-1003",
+    "total_amount": 1250.0,
+    "currency": "USD",
+    "line_items": [
+      { "description": "Ergonomic Chairs", "qty": 5, "unit_price": 250.0 }
+    ]
+  },
+  {
+    "invoice_id": "INV-2026-004",
+    "vendor": "Vertex Security Corp",
+    "po_number": "PO-1004",
+    "total_amount": 9500.0,
+    "currency": "USD",
+    "line_items": [
+      { "description": "Annual SOC2 Penetration Test", "qty": 1, "unit_price": 9500.0 }
+    ]
+  },
+  {
+    "invoice_id": "INV-2026-005",
+    "vendor": "BlueWave Packaging",
+    "po_number": "PO-1005",
+    "total_amount": 3200.0,
+    "currency": "USD",
+    "line_items": [
+      { "description": "Corrugated Boxes (Bulk)", "qty": 1000, "unit_price": 3.2 }
+    ]
+  },
+  {
+    "invoice_id": "INV-2026-006",
+    "vendor": "Summit Data Analytics",
+    "po_number": "PO-1006",
+    "total_amount": 18000.0,
+    "currency": "USD",
+    "line_items": [
+      { "description": "BI Dashboard Consulting", "qty": 120, "unit_price": 150.0 }
+    ]
+  },
+  {
+    "invoice_id": "INV-2026-007",
+    "vendor": "Metro Facilities Mgmt",
+    "po_number": "PO-1007",
+    "total_amount": 2400.0,
+    "currency": "USD",
+    "line_items": [
+      { "description": "Monthly HVAC Maintenance", "qty": 1, "unit_price": 2400.0 }
+    ]
+  },
+  {
+    "invoice_id": "INV-2026-008",
+    "vendor": "Horizon Hardware Ltd",
+    "po_number": "PO-1008",
+    "total_amount": 15600.0,
+    "currency": "USD",
+    "line_items": [
+      { "description": "Developer Laptops", "qty": 8, "unit_price": 1950.0 }
+    ]
+  },
+  {
+    "invoice_id": "INV-2026-009",
+    "vendor": "ClearView Legal LLP",
+    "po_number": null,
+    "total_amount": 7500.0,
+    "currency": "USD",
+    "line_items": [
+      { "description": "Contract Review Retainer", "qty": 1, "unit_price": 7500.0 }
+    ]
+  },
+  {
+    "invoice_id": "INV-2026-010",
+    "vendor": "Pulse Marketing Group",
+    "po_number": "PO-1010",
+    "total_amount": 6400.0,
+    "currency": "USD",
+    "line_items": [
+      { "description": "Q1 Paid Search Management", "qty": 1, "unit_price": 6400.0 }
+    ]
+  }
+]
+

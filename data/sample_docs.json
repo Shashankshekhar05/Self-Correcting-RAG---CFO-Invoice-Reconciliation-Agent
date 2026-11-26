@@ -1,0 +1,143 @@
+[
+  {
+    "doc_id": "PO-1001",
+    "doc_type": "PO",
+    "vendor": "Acme Cloud Services",
+    "po_number": "PO-1001",
+    "text": "Purchase Order PO-1001 for Acme Cloud Services. Item: Enterprise Cloud Hosting - Q1, Qty: 1, Unit Price: $12,000.00, Total: $12,000.00. Approved by CFO."
+  },
+  {
+    "doc_id": "PO-1001-DUP",
+    "doc_type": "PO",
+    "vendor": "Acme Cloud Services",
+    "po_number": "PO-1001",
+    "text": "Purchase Order PO-1001 for Acme Cloud Services. Item: Enterprise Cloud Hosting - Q1, Qty: 1, Unit Price: $12,000.00, Total: $12,000.00. Approved by CFO (Copy)."
+  },
+  {
+    "doc_id": "GRN-1001",
+    "doc_type": "GRN",
+    "vendor": "Acme Cloud Services",
+    "po_number": "PO-1001",
+    "text": "Goods Receipt Note GRN-1001 for PO-1001 (Acme Cloud Services). Service confirmed delivered: Enterprise Cloud Hosting - Q1, Qty: 1, Status: Received in full."
+  },
+  {
+    "doc_id": "CONTRACT-ACME-2026",
+    "doc_type": "Contract",
+    "vendor": "Acme Cloud Services",
+    "po_number": "PO-1001",
+    "text": "Master Services Agreement with Acme Cloud Services for 2026. Quarterly cloud hosting fee is fixed at $12,000.00. No additional surcharges permitted without written addendum."
+  },
+  {
+    "doc_id": "EMAIL-ACME-01",
+    "doc_type": "Email",
+    "vendor": "Acme Cloud Services",
+    "po_number": "PO-1001",
+    "text": "Email from Acme Billing: Please find attached invoice INV-2026-001 for PO-1001 ($12,000.00) for Q1 Enterprise Cloud Hosting."
+  },
+  {
+    "doc_id": "PO-1002",
+    "doc_type": "PO",
+    "vendor": "Apex Logistics",
+    "po_number": "PO-1002",
+    "text": "Purchase Order PO-1002 for Apex Logistics. Item: Freight Shipping, Qty: 10, Unit Price: $450.00, Total: $4,500.00. No fuel surcharge listed."
+  },
+  {
+    "doc_id": "GRN-1002",
+    "doc_type": "GRN",
+    "vendor": "Apex Logistics",
+    "po_number": "PO-1002",
+    "text": "Goods Receipt Note GRN-1002 for PO-1002 (Apex Logistics). Received 10 Freight Shipping units. Condition: Good."
+  },
+  {
+    "doc_id": "CONTRACT-APEX-2026",
+    "doc_type": "Contract",
+    "vendor": "Apex Logistics",
+    "po_number": "PO-1002",
+    "text": "Logistics Contract with Apex Logistics. Base freight rate is $450/unit. Fuel surcharge up to $350 is pre-approved when diesel index exceeds $4.00/gal."
+  },
+  {
+    "doc_id": "EMAIL-APEX-01",
+    "doc_type": "Email",
+    "vendor": "Apex Logistics",
+    "po_number": "PO-1002",
+    "text": "Email from Apex Logistics: Diesel index crossed $4.15/gal this month, so we added the $350.00 fuel surcharge per clause 4.2 of our contract."
+  },
+  {
+    "doc_id": "EMAIL-APEX-01-DUP",
+    "doc_type": "Email",
+    "vendor": "Apex Logistics",
+    "po_number": "PO-1002",
+    "text": "Fwd: Email from Apex Logistics: Diesel index crossed $4.15/gal this month, so we added the $350.00 fuel surcharge per clause 4.2 of our contract."
+  },
+  {
+    "doc_id": "PO-1003",
+    "doc_type": "PO",
+    "vendor": "Northstar Office Supplies",
+    "po_number": "PO-1003",
+    "text": "Purchase Order PO-1003 for Northstar Office Supplies. Item: Ergonomic Chairs, Qty: 5, Unit Price: $250.00, Total: $1,250.00."
+  },
+  {
+    "doc_id": "GRN-1003",
+    "doc_type": "GRN",
+    "vendor": "Northstar Office Supplies",
+    "po_number": "PO-1003",
+    "text": "Goods Receipt Note GRN-1003 for PO-1003 (Northstar Office Supplies). Received 5 Ergonomic Chairs at warehouse."
+  },
+  {
+    "doc_id": "PO-1004",
+    "doc_type": "PO",
+    "vendor": "Vertex Security Corp",
+    "po_number": "PO-1004",
+    "text": "Purchase Order PO-1004 for Vertex Security Corp. Item: Annual SOC2 Penetration Test, Qty: 1, Unit Price: $9,500.00."
+  },
+  {
+    "doc_id": "GRN-1004",
+    "doc_type": "GRN",
+    "vendor": "Vertex Security Corp",
+    "po_number": "PO-1004",
+    "text": "Goods Receipt Note GRN-1004 for PO-1004 (Vertex Security Corp). SOC2 Penetration Test report delivered and accepted by CISO."
+  },
+  {
+    "doc_id": "PO-1005",
+    "doc_type": "PO",
+    "vendor": "BlueWave Packaging",
+    "po_number": "PO-1005",
+    "text": "Purchase Order PO-1005 for BlueWave Packaging. Item: Corrugated Boxes (Bulk), Qty: 1000, Unit Price: $3.20, Total: $3,200.00."
+  },
+  {
+    "doc_id": "GRN-1005",
+    "doc_type": "GRN",
+    "vendor": "BlueWave Packaging",
+    "po_number": "PO-1005",
+    "text": "Goods Receipt Note GRN-1005 for PO-1005 (BlueWave Packaging). Received 900 Corrugated Boxes (100 short-shipped)."
+  },
+  {
+    "doc_id": "PO-1006",
+    "doc_type": "PO",
+    "vendor": "Summit Data Analytics",
+    "po_number": "PO-1006",
+    "text": "Purchase Order PO-1006 for Summit Data Analytics. Item: BI Dashboard Consulting, Qty: 120 hrs, Unit Price: $150.00, Total: $18,000.00."
+  },
+  {
+    "doc_id": "PO-1007",
+    "doc_type": "PO",
+    "vendor": "Metro Facilities Mgmt",
+    "po_number": "PO-1007",
+    "text": "Purchase Order PO-1007 for Metro Facilities Mgmt. Item: Monthly HVAC Maintenance, Qty: 1, Unit Price: $2,400.00."
+  },
+  {
+    "doc_id": "PO-1008",
+    "doc_type": "PO",
+    "vendor": "Horizon Hardware Ltd",
+    "po_number": "PO-1008",
+    "text": "Purchase Order PO-1008 for Horizon Hardware Ltd. Item: Developer Laptops, Qty: 8, Unit Price: $1,950.00, Total: $15,600.00."
+  },
+  {
+    "doc_id": "PO-1010",
+    "doc_type": "PO",
+    "vendor": "Pulse Marketing Group",
+    "po_number": "PO-1010",
+    "text": "Purchase Order PO-1010 for Pulse Marketing Group. Item: Q1 Paid Search Management, Qty: 1, Unit Price: $6,400.00."
+  }
+]
+
